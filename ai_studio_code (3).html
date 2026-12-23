@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アカウント削除のご案内 / Account Deletion - 結果フィルター</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+      line-height: 1.75;
+    }
+    h1 { font-size: 1.7rem; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; }
+    .meta { color: #64748b; font-size: 0.92rem; margin-bottom: 1.5rem; }
+    .card {
+      background: rgba(148, 163, 184, 0.12);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 1rem 0;
+    }
+    hr.lang-divider { margin: 3rem 0 2rem; border: none; border-top: 2px solid #94a3b8; }
+    a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>結果フィルター アカウント・データ削除のご案内</h1>
+    <p class="meta">アプリ名: 結果フィルター（<code>com.aistudio.resultfilter.kxmpzq</code>） / 最終更新日: 2026-12-22</p>
+
+    <h2>1. アプリ内から即時削除する方法</h2>
+    <ol>
+      <li>「結果フィルター」アプリを開きます。</li>
+      <li>「環境設定」→「アカウント連携」→「アカウントを削除」をタップします。</li>
+      <li>必要に応じて「端末内のフィルター設定・履歴も一緒に削除する」を選択し、本人確認（Google 再認証）を完了すると削除されます。</li>
+    </ol>
+
+    <h2>2. アプリを開けない場合の削除依頼（Web / メール）</h2>
+    <div class="card">
+      <p>端末の紛失やアンインストール済みなどでアプリを利用できない場合は、登録済みの Google アカウントのメールアドレスから、以下の宛先へメールでご連絡ください。</p>
+      <ul>
+        <li><strong>宛先：</strong><a href="mailto:kekkafilterplay@gmail.com?subject=%E7%B5%90%E6%9E%9C%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC%20%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E5%89%8A%E9%99%A4%E4%BE%9D%E9%A0%BC">kekkafilterplay@gmail.com</a></li>
+        <li><strong>件名：</strong>結果フィルター アカウント削除依頼</li>
+        <li><strong>本文：</strong>削除を希望する Google アカウントのメールアドレス</li>
+      </ul>
+      <p>本人確認のうえ、原則 7 営業日以内に削除対応を行い、完了後メールにてお知らせします。</p>
+    </div>
+
+    <h2>3. 削除されるデータ・保持されるデータ</h2>
+    <ul>
+      <li><strong>削除されるデータ：</strong>Firebase Authentication のアカウント情報（UID・メールアドレス・表示名）、Cloud Firestore 上の個人選択データ（<code>/users/{uid}/categorySelections</code> および <code>/users/{uid}/keywordSelections</code>）。アプリ内削除で選択した場合は端末内データも削除されます。</li>
+      <li><strong>保持されるデータ：</strong>個人を特定できない形に集計済みのランキング件数（<code>categoryStats</code> / <code>keywordStatsByCountry</code>）。これらは個人アカウント情報とは紐づきません。</li>
+    </ul>
+
+    <p><a href="privacy-policy.html">プライバシーポリシーへ戻る</a></p>
+
+    <hr class="lang-divider" />
+
+    <h1>Results Filter Account &amp; Data Deletion</h1>
+    <p class="meta">App: Results Filter (<code>com.aistudio.resultfilter.kxmpzq</code>) / Last updated: 2026-12-22</p>
+
+    <h2>1. Delete Directly in the App</h2>
+    <ol>
+      <li>Open <strong>Results Filter</strong>.</li>
+      <li>Go to <strong>Environment Settings → Account → Delete Account</strong>.</li>
+      <li>Optionally check <em>Also delete local filter settings and history</em>, then complete Google re-authentication to permanently delete your account.</li>
+    </ol>
+
+    <h2>2. Request Deletion Without App Access</h2>
+    <div class="card">
+      <p>If you can no longer access the app, email us from your registered Google account address:</p>
+      <ul>
+        <li><strong>To:</strong> <a href="mailto:kekkafilterplay@gmail.com?subject=Results%20Filter%20Account%20Deletion%20Request">kekkafilterplay@gmail.com</a></li>
+        <li><strong>Subject:</strong> Results Filter Account Deletion Request</li>
+        <li><strong>Body:</strong> The email address associated with your account</li>
+      </ul>
+      <p>We will verify your request and delete your account data within 7 business days.</p>
+    </div>
+
+    <h2>3. What Is Deleted vs. Retained</h2>
+    <ul>
+      <li><strong>Deleted:</strong> Your Firebase Authentication account (UID, email, display name) and personal Firestore selection records (<code>/users/{uid}/categorySelections</code> and <code>/users/{uid}/keywordSelections</code>). Local device data is also removed if selected during in-app deletion.</li>
+      <li><strong>Retained:</strong> Anonymous, non-identifiable aggregate ranking counters (<code>categoryStats</code> / <code>keywordStatsByCountry</code>), which cannot be linked back to your account.</li>
+    </ul>
+
+    <p><a href="privacy-policy.html">Back to Privacy Policy</a></p>
+  </main>
+</body>
+</html>
